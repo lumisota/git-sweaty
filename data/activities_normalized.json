@@ -14168,5 +14168,18 @@
     "start_date_local": "2026-11-18T17:40:08Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-21",
+    "distance": 20870.2,
+    "elevation_gain": 214.2,
+    "id": "21072199977",
+    "moving_time": 5193.0,
+    "name": "glen clova half marathon",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-21T12:00:08Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
