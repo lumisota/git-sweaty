@@ -14194,5 +14194,18 @@
     "start_date_local": "2026-11-22T11:48:03Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-24",
+    "distance": 3968.4,
+    "elevation_gain": 22.5,
+    "id": "21113287536",
+    "moving_time": 923.0,
+    "name": "allsorts bertie bassett november edition",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-24T18:48:48Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
