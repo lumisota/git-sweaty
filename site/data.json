@@ -7650,6 +7650,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-11-25",
+      "hour": 17,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -16899,11 +16906,20 @@
           "distance": 3968.4,
           "elevation_gain": 22.5,
           "moving_time": 923.0
+        },
+        "2026-11-25": {
+          "activity_ids": [
+            "21124074756"
+          ],
+          "count": 1,
+          "distance": 21283.6,
+          "elevation_gain": 129.0,
+          "moving_time": 6179.0
         }
       }
     }
   },
-  "generated_at": "2026-11-24T23:46:27.680420+00:00",
+  "generated_at": "2026-11-25T23:28:46.716412+00:00",
   "other_bucket": "OtherSports",
   "repo": "lumisota/git-sweaty",
   "source": "strava",

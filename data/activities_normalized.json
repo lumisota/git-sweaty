@@ -14207,5 +14207,18 @@
     "start_date_local": "2026-11-24T18:48:48Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-25",
+    "distance": 21283.6,
+    "elevation_gain": 129.0,
+    "id": "21124074756",
+    "moving_time": 6179.0,
+    "name": "haddies mars bar november edition",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-25T17:43:16Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
