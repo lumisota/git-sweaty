@@ -14233,5 +14233,18 @@
     "start_date_local": "2026-11-26T16:39:51Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 4938.8,
+    "elevation_gain": 54.2,
+    "id": "21151691879",
+    "moving_time": 1099.0,
+    "name": "kirkcaldy parkrun",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-28T09:31:35Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
