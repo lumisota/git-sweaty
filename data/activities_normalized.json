@@ -14222,6 +14222,19 @@
     "year": 2026
   },
   {
+    "date": "2026-11-25",
+    "distance": 1000.0,
+    "elevation_gain": 0.0,
+    "id": "21170453907",
+    "moving_time": 420.0,
+    "name": "warm-up",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-25T17:25:00Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
     "date": "2026-11-26",
     "distance": 5158.2,
     "elevation_gain": 23.2,
@@ -14244,6 +14257,32 @@
     "raw_activity_type": "Run",
     "raw_type": "Run",
     "start_date_local": "2026-11-28T09:31:35Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 11837.1,
+    "elevation_gain": 81.8,
+    "id": "21165080196",
+    "moving_time": 3253.0,
+    "name": "out to kilrenny and back again",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T11:04:31Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 12771.8,
+    "elevation_gain": 92.4,
+    "id": "21170456407",
+    "moving_time": 3835.0,
+    "name": "out to anstruther and then a mars bar loop",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-29T19:12:21Z",
     "type": "Run",
     "year": 2026
   }
