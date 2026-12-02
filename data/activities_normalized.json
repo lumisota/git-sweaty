@@ -14285,5 +14285,18 @@
     "start_date_local": "2026-11-29T19:12:21Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 7276.6,
+    "elevation_gain": 27.6,
+    "id": "21195266136",
+    "moving_time": 2454.0,
+    "name": "allsorts visit the lampposts of windmill road",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-01T18:40:28Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
