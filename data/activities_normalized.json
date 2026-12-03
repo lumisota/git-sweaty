@@ -14298,5 +14298,18 @@
     "start_date_local": "2026-12-01T18:40:28Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 22614.5,
+    "elevation_gain": 159.5,
+    "id": "21206924752",
+    "moving_time": 6841.0,
+    "name": "haddies st adrian\u2019s place loops + milton crescent relay",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-02T17:37:26Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
