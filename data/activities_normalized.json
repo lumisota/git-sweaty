@@ -14350,5 +14350,18 @@
     "start_date_local": "2026-12-05T09:33:42Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 14013.0,
+    "elevation_gain": 117.7,
+    "id": "21254239694",
+    "moving_time": 4159.0,
+    "name": "kilwinning \u2192 stevenston loop",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-06T18:37:19Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
