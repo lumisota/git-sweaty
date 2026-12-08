@@ -14363,5 +14363,18 @@
     "start_date_local": "2026-12-06T18:37:19Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-07",
+    "distance": 5119.3,
+    "elevation_gain": 44.7,
+    "id": "21258115003",
+    "moving_time": 1562.0,
+    "name": "out to anstruther and back",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-07T08:32:40Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
