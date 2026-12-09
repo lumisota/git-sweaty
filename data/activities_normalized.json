@@ -14376,5 +14376,18 @@
     "start_date_local": "2026-12-07T08:32:40Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 22341.2,
+    "elevation_gain": 171.2,
+    "id": "21278451774",
+    "moving_time": 6851.0,
+    "name": "allsorts ladywalk/burial brae loops",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-08T17:41:38Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
