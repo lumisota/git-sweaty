@@ -14389,5 +14389,18 @@
     "start_date_local": "2026-12-08T17:41:38Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 6055.9,
+    "elevation_gain": 42.9,
+    "id": "21284303577",
+    "moving_time": 1739.0,
+    "name": "out to st monans and back again",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-09T11:00:06Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
