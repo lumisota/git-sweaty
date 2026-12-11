@@ -14402,5 +14402,18 @@
     "start_date_local": "2026-12-09T11:00:06Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 5704.4,
+    "elevation_gain": 41.8,
+    "id": "21301613779",
+    "moving_time": 2003.0,
+    "name": "allsorts in lundin links",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-10T18:38:01Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
