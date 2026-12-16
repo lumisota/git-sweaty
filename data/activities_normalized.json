@@ -14480,5 +14480,31 @@
     "start_date_local": "2026-12-14T18:54:52Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 3960.8,
+    "elevation_gain": 22.5,
+    "id": "21357961354",
+    "moving_time": 856.0,
+    "name": "allsorts bertie bassett december edition",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T18:55:27Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 1066.5,
+    "elevation_gain": 4.4,
+    "id": "21362410875",
+    "moving_time": 367.0,
+    "name": "bertie warm-up",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T18:43:48Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
