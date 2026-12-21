@@ -14571,5 +14571,31 @@
     "start_date_local": "2026-12-19T14:18:03Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 6010.4,
+    "elevation_gain": 51.5,
+    "id": "21414153496",
+    "moving_time": 1779.0,
+    "name": "loop around kilwinning",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-20T19:50:06Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 5084.3,
+    "elevation_gain": 46.8,
+    "id": "21424656299",
+    "moving_time": 1409.0,
+    "name": "out to anstruther and back",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-21T20:46:32Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
