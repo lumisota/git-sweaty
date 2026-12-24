@@ -14610,5 +14610,31 @@
     "start_date_local": "2026-12-22T17:16:38Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 6399.7,
+    "elevation_gain": 41.2,
+    "id": "21448949742",
+    "moving_time": 1493.0,
+    "name": "haddies mars bar december edition",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-23T19:17:43Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 5132.2,
+    "elevation_gain": 23.1,
+    "id": "21458077923",
+    "moving_time": 1601.0,
+    "name": "loop around saltcoats",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-24T18:57:03Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
