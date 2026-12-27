@@ -14662,5 +14662,18 @@
     "start_date_local": "2026-12-26T09:48:01Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 7832.6,
+    "elevation_gain": 77.3,
+    "id": "21488008912",
+    "moving_time": 2357.0,
+    "name": "loop of kilwinning",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-27T15:50:13Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
