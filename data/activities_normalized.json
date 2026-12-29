@@ -14675,5 +14675,18 @@
     "start_date_local": "2026-12-27T15:50:13Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 9844.3,
+    "elevation_gain": 26.2,
+    "id": "21494944157",
+    "moving_time": 2354.0,
+    "name": "tilli 10K",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-28T10:02:27Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
