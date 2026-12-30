@@ -14688,5 +14688,31 @@
     "start_date_local": "2026-12-28T10:02:27Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 8177.6,
+    "elevation_gain": 50.7,
+    "id": "21516500457",
+    "moving_time": 2352.0,
+    "name": "allsorts x haddies",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-29T18:40:42Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-30",
+    "distance": 5035.4,
+    "elevation_gain": 43.6,
+    "id": "21519405793",
+    "moving_time": 1484.0,
+    "name": "out to the coop and back",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-30T09:31:36Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
